@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>姥義麵 La pasta di nonna｜義大利小館</title>
+<meta name="description" content="姥義麵 La pasta di nonna 義大利小館｜台北大安區四維路的義式家常料理。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#27251f;--cream:#f7f1e7;--paper:#fffaf2;--olive:#4c5a43;--red:#9b3d2f;--gold:#b18a54}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:var(--cream);font-family:"Noto Sans TC",sans-serif}a{color:inherit;text-decoration:none}
+.nav{position:fixed;z-index:20;top:0;left:0;right:0;padding:18px 5vw;display:flex;align-items:center;justify-content:space-between;color:#fff;background:linear-gradient(#0009,transparent);transition:.3s}
+.nav.scrolled{background:#29271feF;backdrop-filter:blur(10px)}.brand{font-family:"Cormorant Garamond",serif;font-size:30px;font-weight:700;line-height:.8}.brand small{font:10px "Noto Sans TC";letter-spacing:2px;opacity:.8}
+.links{display:flex;gap:28px;font-size:14px}.links a{opacity:.9}.links a:hover{opacity:1}.nav .cta{padding:10px 18px;border:1px solid #ffffff88;border-radius:999px}
+.hero{min-height:92vh;display:grid;place-items:center;text-align:center;color:#fff;padding:120px 20px 80px;position:relative;overflow:hidden;background:
+linear-gradient(90deg,#1d1710a8,#1d171033),url("https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=1800&q=85") center/cover}
+.hero:after{content:"";position:absolute;inset:auto 0 0;height:180px;background:linear-gradient(transparent,var(--cream))}
+.hero-inner{position:relative;z-index:1;max-width:900px}.eyebrow{letter-spacing:5px;font-size:12px;margin-bottom:18px}.hero h1{font-family:"Cormorant Garamond",serif;font-size:clamp(72px,11vw,145px);line-height:.72;margin:0 0 28px}.hero h1 span{display:block;font-size:.25em;letter-spacing:6px;font-family:"Noto Sans TC";font-weight:400;line-height:1.8}.hero p{font-size:17px;line-height:2;margin:0 auto 30px;max-width:580px}.buttons{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.btn{padding:13px 24px;border-radius:999px;background:var(--paper);color:var(--ink);font-weight:700}.btn.dark{background:var(--red);color:#fff}
+section{padding:100px 7vw}.intro{display:grid;grid-template-columns:1fr 1.15fr;gap:80px;align-items:center}.kicker{color:var(--red);font-size:12px;letter-spacing:4px;font-weight:700}.title{font-family:"Cormorant Garamond",serif;font-size:64px;line-height:.9;margin:15px 0 25px}.intro p{line-height:2;color:#625e55}.note{margin-top:30px;border-left:2px solid var(--gold);padding-left:20px;font-family:"Cormorant Garamond",serif;font-size:22px}.photo{border-radius:2px;overflow:hidden}.photo img{width:100%;height:600px;object-fit:cover;display:block}.menu{background:var(--paper)}.section-head{text-align:center;margin-bottom:50px}.section-head .title{margin-bottom:10px}.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1200px;margin:auto}.dish{background:#fff;border:1px solid #e9e0d2;overflow:hidden;transition:.25s}.dish:hover{transform:translateY(-5px);box-shadow:0 18px 40px #3b2a1a14}.dish img{width:100%;height:245px;object-fit:cover}.dish-body{padding:22px}.dish-top{display:flex;justify-content:space-between;gap:10px}.dish h3{margin:0;font-size:18px}.price{color:var(--red);font-weight:700;white-space:nowrap}.dish p{color:#777166;font-size:13px;line-height:1.8;margin:12px 0 0}.story{background:var(--olive);color:#fff;display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.story .title{color:#fff}.story p{color:#e8e5db;line-height:2}.story-img img{height:520px;width:100%;object-fit:cover}.info{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}.info-card{padding:30px;background:#fff;border:1px solid #e9e0d2}.info-card h3{font-family:"Cormorant Garamond";font-size:30px;margin:0 0 20px}.info-card p{line-height:2;color:#625e55}.reserve{background:var(--red);color:#fff;text-align:center;padding:90px 20px}.reserve .title{margin-top:10px}.reserve p{opacity:.85;margin-bottom:30px}.footer{background:#211f1a;color:#dcd5c9;padding:45px 7vw;display:flex;justify-content:space-between;gap:20px;align-items:center}.footer .brand{color:#fff}.footer small{color:#9e988e}
+.reveal{opacity:0;transform:translateY(25px);transition:.7s}.reveal.show{opacity:1;transform:none}
+@media(max-width:800px){.links{display:none}.nav{padding:16px 20px}.hero{min-height:85vh}.hero h1{font-size:80px}.intro,.story,.info{grid-template-columns:1fr;gap:35px}.photo img,.story-img img{height:420px}.menu-grid{grid-template-columns:1fr}.title{font-size:52px}section{padding:70px 20px}.footer{flex-direction:column;align-items:flex-start}}
+</style>
+</head>
+<body>
+<nav class="nav" id="nav">
+  <a class="brand" href="#">姥義麵 <small>LA PASTA DI NONNA</small></a>
+  <div class="links"><a href="#story">關於姥義麵</a><a href="#menu">菜單</a><a href="#info">資訊</a><a href="#reserve">訂位</a></div>
+  <a class="cta" href="tel:0227015586">立即訂位</a>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">LA PASTA DI NONNA · ITALIAN KITCHEN</div>
+    <h1>姥義麵<span>把義大利的家常味，帶進台北的日常</span></h1>
+    <p>在大安區的巷弄裡，吃一盤好好煮的義大利麵、一道暖心的燉飯，像回到姥姥家的餐桌。</p>
+    <div class="buttons"><a class="btn dark" href="tel:0227015586">電話訂位</a><a class="btn" href="#menu">看看菜單 ↓</a></div>
+  </div>
+</header>
+
+<section class="intro reveal">
+  <div>
+    <div class="kicker">ABOUT NONNA</div>
+    <div class="title">一間藏在巷子裡的<br>義大利小館</div>
+    <p>姥義麵位於台北大安區四維路巷弄，主打義大利家常料理。從義大利麵、燉飯到開胃菜與甜點，讓每一道菜都保留食材本身的風味。</p>
+    <div class="note">「Nonna」在義大利文裡，是姥姥、祖母的意思。</div>
+  </div>
+  <div class="photo"><img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=1200&q=85" alt="義大利麵"></div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="section-head reveal"><div class="kicker">FROM OUR KITCHEN</div><div class="title">姥姥今天煮什麼？</div><p>精選店內人氣料理｜實際價格與供應以店家最新菜單為準</p></div>
+  <div class="menu-grid">
+    <article class="dish reveal"><img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=900&q=85"><div class="dish-body"><div class="dish-top"><h3>白酒蛤蜊直麵</h3><span class="price">$315</span></div><p>清爽白酒香氣搭配蛤蜊鮮味，經典又耐吃。</p></div></article>
+    <article class="dish reveal"><img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=900&q=85"><div class="dish-body"><div class="dish-top"><h3>嫩雞胸牛肝蕈貓耳麵</h3><span class="price">$315</span></div><p>人氣貓耳麵搭配嫩雞胸與濃郁野菇香氣。</p></div></article>
+    <article class="dish reveal"><img src="https://images.unsplash.com/photo-1533777857889-4be7c70b33f7?auto=format&fit=crop&w=900&q=85"><div class="dish-body"><div class="dish-top"><h3>西西里蕃茄海鮮燉飯</h3><span class="price">$395</span></div><p>酸甜番茄與海鮮鮮味，適合喜歡清爽風味的你。</p></div></article>
+    <article class="dish reveal"><img src="https://images.unsplash.com/photo-1572449043416-55f4685c9bb7?auto=format&fit=crop&w=900&q=85"><div class="dish-body"><div class="dish-top"><h3>燒烤牛肩栗子燉飯</h3><span class="price">$460</span></div><p>燒烤牛肩、栗子與濃郁燉飯，份量扎實。</p></div></article>
+    <article class="dish reveal"><img src="https://images.unsplash.com/photo-1562967916-eb82221dfb92?auto=format&fit=crop&w=900&q=85"><div class="dish-body"><div class="dish-top"><h3>招牌蒜味脆薯</h3><span class="price">人氣推薦</span></div><p>桌上分享小點，香酥蒜味很適合搭配主餐。</p></div></article>
+    <article class="dish reveal"><img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=900&q=85"><div class="dish-body"><div class="dish-top"><h3>提拉米蘇</h3><span class="price">甜點</span></div><p>用一份經典義式甜點，替這頓飯收尾。</p></div></article>
+  </div>
+</section>
+
+<section class="story" id="story">
+  <div class="story-img reveal"><img src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=1200&q=85" alt="義式餐桌"></div>
+  <div class="reveal"><div class="kicker">THE ITALIAN TABLE</div><div class="title">不是高高在上的料理，<br>而是一張餐桌。</div><p>我們喜歡義大利料理最迷人的地方：一張桌子、幾道料理、三五個人，慢慢吃、慢慢聊。</p><p>所以姥義麵想做的，不只是義大利麵，而是一間讓你下次還想帶朋友來的義式小館。</p></div>
+</section>
+
+<section id="info">
+  <div class="section-head reveal"><div class="kicker">VISIT US</div><div class="title">來巷子裡找我們</div></div>
+  <div class="info">
+    <div class="info-card reveal"><h3>店家資訊</h3><p><b>地址</b><br>台北市大安區四維路208巷14號</p><p><b>電話</b><br><a href="tel:0227015586">02 2701 5586</a></p><p><b>營業時間</b><br>週二～週日<br>11:30–14:30<br>17:30–21:30<br><br>週一公休</p></div>
+    <div class="info-card reveal"><h3>科技大樓站 · 步行可達</h3><p>從捷運科技大樓站出發，走進四維路的巷弄，找一間有義大利地圖、明信片與家常餐桌氣氛的小館。</p><a class="btn dark" style="display:inline-block;margin-top:10px" href="https://www.google.com/maps/search/?api=1&query=姥義麵%20La%20pasta%20di%20nonna" target="_blank">開啟地圖 ↗</a></div>
+  </div>
+</section>
+
+<section class="reserve" id="reserve">
+  <div class="kicker">A TABLE FOR YOU</div><div class="title">今晚，來吃姥義麵。</div>
+  <p>想訂位？直接打電話給我們。</p>
+  <a class="btn" href="tel:0227015586">02 2701 5586　→</a>
+</section>
+
+<footer class="footer"><div class="brand">姥義麵 <small>LA PASTA DI NONNA</small></div><small>© 2026 La pasta di nonna · Demo website concept</small></footer>
+<script>
+const nav=document.getElementById('nav');
+window.addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>30));
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+</script>
+</body>
+</html>
