@@ -14,7 +14,7 @@ The Japanese and English sites each have matching page structure and navigation.
 - `works/dogo/`: 道後日和 home, Rooms, Experience, Access, FAQ, and Contact; all core pages also have complete English versions in `works/dogo/en/`.
 - `works/hakuba/`: complete, consistently structured Home, Stay, Activities, Guide, and Contact pages in `en/` and `ja/`. The top-level route opens the full Japanese homepage and switches directly to the matching English home.
 
-Both accommodation brands are fictional concept projects. There are no false reviews, real property addresses, room availability, or booking/payment functions. Dogo Biyori includes concept-only sample room prices, a bilingual six-question FAQ, a general-area map link, a validated demo inquiry form, reservation-flow CTA, and back-to-top control. Contact forms validate in the browser but do not transmit or store entries.
+Both accommodation brands are fictional concept projects. There are no false reviews, real property addresses, room availability, or booking/payment functions. Dogo Biyori includes concept-only sample room prices, a bilingual six-question FAQ, a general-area map link, a validated demo inquiry form, reservation-flow CTA, and back-to-top control. The YORI STUDIO Japanese and English inquiry forms submit through Web3Forms to the configured email. The accommodation concept-project forms remain browser-only demos.
 
 ## Production setup
 
