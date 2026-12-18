@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>繁中対応チェック｜台湾のお客様に、あなたの店は見つけてもらえますか？ | YORI STUDIO</title>
+<meta name="description" content="宿泊・飲食・地域のお店向け。10の質問に答えるだけで、繁体字（台湾）対応の現状と改善のヒントが分かる無料セルフチェックです。個人情報の入力は不要です。">
+<style>
+:root{
+--ink:#22303a; --muted:#5b6b76; --line:#d9e2e8; --bg:#f6f8f7;
+--accent:#1f7a6d; --accent-dark:#155e53; --warn:#b7791f; --soft:#e8f2ef;
+--card:#ffffff; --radius:14px;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;
+background:var(--bg);color:var(--ink);line-height:1.7;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:20px 16px 64px}
+header.hero{padding:28px 4px 8px}
+.brand{font-size:.85rem;letter-spacing:.12em;color:var(--accent-dark);font-weight:700}
+h1{font-size:1.65rem;line-height:1.4;margin:.35em 0.4em}
+.lead{color:var(--muted);margin:0 0 6px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.meta span{background:var(--soft);color:var(--accent-dark);border-radius:999px;
+padding:3px 12px;font-size:.82rem;font-weight:600}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+padding:20px;margin-top:16px}
+.progress{height:8px;background:var(--line);border-radius:999px;overflow:hidden;margin:6px 0 4px}
+.progress>i{display:block;height:100%;width:0;background:var(--accent);transition:width.3s}
+.progress-label{font-size:.82rem;color:var(--muted)}
+fieldset{border:0;margin:0;padding:18px 0;border-bottom:1px solid var(--line)}
+fieldset:last-of-type{border-bottom:0}
+legend{font-weight:700;padding:0;margin-bottom:4px}
+.qnum{color:var(--accent);margin-right:.4em}
+.hint{color:var(--muted);font-size:.88rem;margin:0 0 10px}
+.opts{display:grid;gap:8px}
+.opts label{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);
+border-radius:10px;padding:11px 14px;cursor:pointer;background:#fff}
+.opts label:has(input:checked){border-color:var(--accent);background:var(--soft)}
+.opts input{margin-top:5px;accent-color:var(--accent);width:18px;height:18px;flex:none}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px}
+.primary{display:block;width:100%;background:var(--accent);color:#fff;font-weight:700;
+font-size:1.05rem;padding:16px;margin-top:20px}
+.primary:hover{background:var(--accent-dark)}
+.primary:disabled{background:#a9c4be;cursor:not-allowed}
+.note{font-size:.82rem;color:var(--muted);margin-top:10px}
+#result{display:none}
+.score-box{text-align:center;padding:10px 0 4px}
+.score{font-size:3.4rem;font-weight:800;line-height:1;color:var(--accent-dark)}
+.score small{font-size:1.1rem;color:var(--muted);font-weight:600}
+.band{font-weight:700;font-size:1.1rem;margin:.4em 0.2em}
+.band-msg{color:var(--muted);margin:0}
+h2{font-size:1.15rem;margin:1.4em 0.5em}
+.gap{border-left:4px solid var(--warn);background:#fdf8ec;border-radius:0 10px 10px 0;
+padding:12px 16px;margin:10px 0}
+.gap b{display:block}
+.gap p{margin:.25em 0 0;color:#4c4433;font-size:.94rem}
+.ok{border-left:4px solid var(--accent);background:var(--soft);border-radius:0 10px 10px 0;
+padding:12px 16px;margin:10px 0}
+.cta{background:var(--accent-dark);color:#fff;border-radius:var(--radius);padding:22px;margin-top:22px}
+.cta h2{margin-top:0;color:#fff}
+.cta p{margin:.4em 0}
+.line-btn{display:block;text-align:center;background:#06c755;color:#fff;text-decoration:none;
+font-weight:700;font-size:1.05rem;border-radius:12px;padding:15px;margin-top:14px}
+.ghost{display:block;width:100%;background:transparent;color:#fff;border:1px solid rgba(255,255,255,.6);
+padding:12px;margin-top:10px;font-weight:600}
+footer{color:var(--muted);font-size:.82rem;margin-top:28px;padding:0 4px}
+footer a{color:var(--accent-dark)}
+@media (max-width:480px){h1{font-size:1.4rem}.card{padding:16px}.score{font-size:2.8rem}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+<div class="brand">YORI STUDIO（台湾・台北）</div>
+<h1>繁中対応チェック<br>台湾のお客様に、あなたの店は見つけてもらえますか？</h1>
+<p class="lead">宿泊・飲食・地域のお店向けの無料セルフチェックです。10の質問に答えると、繁体字（台湾）対応の現状スコアと、優先して直すとよいポイントが分かります。</p>
+<div class="meta">
+<span>約1分</span><span>個人情報の入力なし</span><span>結果はこの画面だけに表示</span>
+</div>
+</header>
+
+<form id="check" class="card" novalidate>
+<div class="progress-label" id="progressLabel">0 / 10 問 回答済み</div>
+<div class="progress"><i id="progressBar"></i></div>
+<div id="questions"></div>
+<button type="submit" class="primary" id="submitBtn" disabled>結果を見る</button>
+<p class="note">※ これは自己申告にもとづく簡易チェックです。実際の検索順位や集客効果を保証するものではありません。「分からない」を選んだ項目は、まず確認すること自体が改善の第一歩として扱います。</p>
+</form>
+
+<section id="result" class="card" aria-live="polite">
+<div class="score-box">
+<div class="score"><span id="scoreNum">0</span><small> / 100点</small></div>
+<p class="band" id="bandTitle"></p>
+<p class="band-msg" id="bandMsg"></p>
+</div>
+<h2>優先して見直すとよいポイント</h2>
+<div id="gaps"></div>
+<div id="oks"></div>
+
+<div class="cta">
+<h2>結果をもとに、具体的な改善案を受け取りませんか？</h2>
+<p>LINEで友だち追加して、この結果画面のスクリーンショット（または下のボタンでコピーした結果）を送ってください。あなたの店に合わせた改善の優先順位を、通常2営業日以内にお返しします。相談だけでも大丈夫です。</p>
+<p>初回モニター制作は ¥49,800（1店舗・条件あり）。まずは無料相談からどうぞ。</p>
+<a class="line-btn" href="https://lin.ee/VXrODJJ" target="_blank" rel="noopener">LINEで無料相談する（@039uwxib）</a>
+<button type="button" class="ghost" id="copyBtn">結果をコピーしてLINEに貼る</button>
+<p class="note" style="color:rgba(255,255,255,.8)" id="copyMsg"></p>
+</div>
+<button type="button" class="primary" id="retryBtn" style="background:#fff;color:var(--accent-dark);border:1px solid var(--accent)">もう一度チェックする</button>
+</section>
+
+<footer>
+<p>YORI STUDIO は台湾・台北を拠点に、日本の地方中小商家向けのウェブサイト制作・多言語対応・地域SEOをお手伝いしています。<br>
+公式サイト：<a href="https://ej0226.github.io/YORI-STUDIO/" target="_blank" rel="noopener">https://ej0226.github.io/YORI-STUDIO/</a></p>
+<p>このページは入力内容を送信・保存しません。計分はすべてお使いの端末の中で行われます。</p>
+</footer>
+</div>
+
+<script>
+"use strict";
+var QUESTIONS = [
+{ id:"page", points:12, cat:"公式サイト",
+q:"公式サイトに、繁体字（台湾華語）のページがありますか？",
+hint:"自動翻訳ボタンだけではなく、繁体字で読めるページがあるかどうかです。",
+gap:"繁体字ページがない",
+advice:"台湾のお客様は、まず繁体字で読めるかどうかで「自分向けの店かどうか」を判断します。トップと料金・アクセスだけでも繁体字ページを用意すると、入口が一気に広がります。"},
+{ id:"booking", points:14, cat:"予約導線",
+q:"繁体字のまま、予約・問い合わせまで進めますか？",
+hint:"予約フォームや予約サイトの画面が、日本語だけになっていないか確認してください。",
+gap:"予約の途中で日本語だけになる",
+advice:"見つけてもらえても、予約画面で読めなくなると離脱します。繁体字の案内文＋外部予約サイトへの導線、またはLINEでの問い合わせ受付を用意しましょう。"},
+{ id:"price", points:8, cat:"料金表示",
+q:"料金が「1名あたり／1室あたり」「食事付きかどうか」まで分かる形で書かれていますか？",
+hint:"台湾の宿泊検索では1室料金表示が主流で、日本式の1名料金は誤解されやすいポイントです。",
+gap:"料金の単位が分かりにくい",
+advice:"「1名 ○○円（2名1室・夕朝食付き）」のように単位と含まれるものを明記し、繁体字でも同じ説明を置きましょう。問い合わせの往復が減ります。"},
+{ id:"gbp", points:12, cat:"Googleマップ",
+q:"Googleマップ（ビジネスプロフィール）の営業時間・写真・説明文は最新ですか？",
+hint:"台湾の旅行者はGoogleマップで店を探し、口コミと写真で決めることが多いです。",
+gap:"Googleマップの情報が古い／薄い",
+advice:"営業時間・定休日・写真を最新にし、説明文に繁体字の一文（例：歡迎台灣旅客）を加えましょう。検索結果で見つけてもらう土台になります。"},
+{ id:"contact", points:10, cat:"問い合わせ",
+q:"LINEやメールなど、台湾のお客様が使いやすい問い合わせ手段が案内されていますか？",
+hint:"台湾ではLINEの利用率が非常に高く、電話のみの受付はハードルになります。",
+gap:"問い合わせ手段が電話中心",
+advice:"LINE公式アカウントや問い合わせフォームへのリンクを、繁体字の案内付きで置きましょう。「繁体字での問い合わせ歓迎」の一文があるだけで相談しやすくなります。"},
+{ id:"faq", points:10, cat:"よくある質問",
+q:"チェックイン時間・支払い方法・キャンセル規定が、繁体字で確認できますか？",
+hint:"海外のお客様が予約前に必ず確認する3点です。",
+gap:"支払い・キャンセル等のFAQがない",
+advice:"チェックイン／アウト、支払い（カード・現金）、キャンセル料、駐車場の有無を繁体字FAQにまとめましょう。予約前の不安が減り、無断キャンセルの予防にもなります。"},
+{ id:"access", points:8, cat:"アクセス",
+q:"最寄り駅・空港からの行き方が、繁体字（または地図付き）で案内されていますか？",
+hint:"地方のお店ほど、行き方が分かるかどうかが来店の決め手になります。",
+gap:"アクセス案内が日本語のみ",
+advice:"駅名の繁体字表記、バスの乗り方、所要時間を地図リンク付きで案内しましょう。レンタカー利用者向けに駐車場情報もあると安心です。"},
+{ id:"rules", points:8, cat:"注意事項",
+q:"食事の内容・アレルギー対応・温泉や施設のルールが、事前に分かる形で書かれていますか？",
+hint:"例：夕食の時間、苦手食材の相談可否、貸切風呂、刺青の可否など。",
+gap:"施設ルール・食事の説明が不足",
+advice:"台湾のお客様は食事内容と施設ルールを事前に確認したがります。繁体字で要点だけでも書いておくと、当日のトラブルと問い合わせが減ります。"},
+{ id:"mobile", points:8, cat:"スマホ対応",
+q:"スマホでサイトを開いたとき、予約・問い合わせボタンがすぐ見つかりますか？",
+hint:"旅行中の検索はほぼスマホです。実際に自分のスマホで開いて確認してみてください。",
+gap:"スマホで予約ボタンが見つけにくい",
+advice:"スマホ表示で「予約」「LINEで相談」ボタンがスクロールせずに見える位置にあるか確認しましょう。表示が遅い・文字が小さい場合も見直しのサインです。"},
+{ id:"search", points:10, cat:"検索対策",
+q:"地域名や店名の繁体字表記で検索したとき、あなたの店が見つかりますか？",
+hint:"例：「○○溫泉 住宿」「○○ 餐廳 推薦」のように、台湾の人が打ちそうな言葉で検索してみてください。",
+gap:"繁体字検索で見つけてもらえない",
+advice:"ページのタイトルや見出しに地域名の繁体字表記を入れ、繁体字ページと日本語ページを正しく対応付け（hreflang等）しましょう。検索の入口づくりです。"}
+];
+var OPTIONS = [
+{ value:1, label:"できている"},
+{ value:0.5, label:"一部だけ／自信がない"},
+{ value:0, label:"できていない"},
+{ value:0, label:"分からない（確認したことがない）"}
+];
+
+var qWrap = document.getElementById("questions");
+QUESTIONS.forEach(function(item, i){
+var fs = document.createElement("fieldset");
+var legend = document.createElement("legend");
+legend.innerHTML = '<span class="qnum">Q' + (i+1) + '.</span>' + item.q +
+' <span style="color:var(--muted);font-size:.8rem;font-weight:600">［' + item.cat + '］</span>';
+fs.appendChild(legend);
+var hint = document.createElement("p");
+hint.className = "hint"; hint.textContent = item.hint;
+fs.appendChild(hint);
+var opts = document.createElement("div"); opts.className = "opts";
+OPTIONS.forEach(function(opt, j){
+var label = document.createElement("label");
+var input = document.createElement("input");
+input.type = "radio"; input.name = item.id; input.value = opt.value;
+input.dataset.label = opt.label;
+label.appendChild(input);
+label.appendChild(document.createTextNode(opt.label));
+opts.appendChild(label);
+});
+fs.appendChild(opts);
+qWrap.appendChild(fs);
+});
+
+var form = document.getElementById("check");
+var submitBtn = document.getElementById("submitBtn");
+function answeredCount(){
+var n = 0;
+QUESTIONS.forEach(function(item){
+if (form.querySelector('input[name="' + item.id + '"]:checked')) n++;
+});
+return n;
+}
+form.addEventListener("change", function(){
+var n = answeredCount();
+document.getElementById("progressLabel").textContent = n + " / " + QUESTIONS.length + " 問 回答済み";
+document.getElementById("progressBar").style.width = (n / QUESTIONS.length * 100) + "%";
+submitBtn.disabled = n < QUESTIONS.length;
+});
+
+var lastSummary = "";
+form.addEventListener("submit", function(ev){
+ev.preventDefault();
+if (answeredCount() < QUESTIONS.length) return;
+var score = 0, gaps = [], oks = [], lines = [];
+QUESTIONS.forEach(function(item){
+var sel = form.querySelector('input[name="' + item.id + '"]:checked');
+var ratio = parseFloat(sel.value);
+var got = item.points * ratio;
+score += got;
+lines.push("Q." + item.cat + "：" + sel.dataset.label);
+if (ratio < 1) gaps.push({ item:item, lost:item.points - got, ratio:ratio});
+else oks.push(item);
+});
+score = Math.round(score);
+gaps.sort(function(a,b){ return b.lost - a.lost;});
+
+document.getElementById("scoreNum").textContent = score;
+var bandTitle, bandMsg;
+if (score >= 80){
+bandTitle = "台湾のお客様を受け入れる土台が、かなり整っています";
+bandMsg = "あとは細部の磨き込みで、見つけてもらいやすさ・予約のしやすさがさらに上がります。下のポイントを確認してみてください。";
+} else if (score >= 50){
+bandTitle = "入口はありますが、途中で離脱されやすい状態です";
+bandMsg = "見つけてもらえても、予約や問い合わせの段階で止まってしまう可能性があります。優先度の高い項目から直すと効果的です。";
+} else {
+bandTitle = "台湾のお客様にとって、まだ「見つけにくい・予約しにくい」状態です";
+bandMsg = "裏を返せば、伸びしろが大きいということです。まずは繁体字の入口ページと問い合わせ導線から整えるのがおすすめです。";
+}
+document.getElementById("bandTitle").textContent = bandTitle;
+document.getElementById("bandMsg").textContent = bandMsg;
+
+var gapsEl = document.getElementById("gaps");
+gapsEl.innerHTML = "";
+if (!gaps.length){
+gapsEl.innerHTML = '<div class="ok"><b>大きな不足は見当たりませんでした</b>' +
+'<p>定期的に情報（営業時間・料金・写真）が古くなっていないかだけ確認してください。</p></div>';
+}
+gaps.forEach(function(g){
+var div = document.createElement("div"); div.className = "gap";
+var state = g.ratio === 0? "未対応": "一部対応";
+div.innerHTML = "<b>" + g.item.gap + "（" + g.item.cat + "・" + state + "）</b><p>" + g.item.advice + "</p>";
+gapsEl.appendChild(div);
+});
+
+var oksEl = document.getElementById("oks");
+oksEl.innerHTML = "";
+if (oks.length){
+var div = document.createElement("div"); div.className = "ok";
+div.innerHTML = "<b>すでにできていること</b><p>" +
+oks.map(function(o){ return o.cat;}).join("／") +
+" は対応済みです。この強みは繁体字ページでもそのまま伝えてください。</p>";
+oksEl.appendChild(div);
+}
+
+lastSummary = "" + score + "点 / 100点\n" + lines.join("\n") +
+"\n優先ポイント：" + (gaps.length? gaps.slice(0,3).map(function(g){ return g.item.gap;}).join("、"): "大きな不足なし") +
+"\n改善案の相談をお願いします。";
+
+form.style.display = "none";
+var result = document.getElementById("result");
+result.style.display = "block";
+result.scrollIntoView({ behavior:"smooth", block:"start"});
+});
+
+document.getElementById("copyBtn").addEventListener("click", function(){
+var msg = document.getElementById("copyMsg");
+function done(){ msg.textContent = "コピーしました。LINEのトークに貼り付けて送ってください。";}
+function fail(){ msg.textContent = "コピーできませんでした。結果画面のスクリーンショットを送っていただいても大丈夫です。";}
+if (navigator.clipboard && navigator.clipboard.writeText){
+navigator.clipboard.writeText(lastSummary).then(done, fail);
+} else {
+var ta = document.createElement("textarea");
+ta.value = lastSummary; document.body.appendChild(ta);
+ta.select();
+try { document.execCommand("copy")? done(): fail();} catch(e){ fail();}
+document.body.removeChild(ta);
+}
+});
+
+document.getElementById("retryBtn").addEventListener("click", function(){
+form.reset();
+form.dispatchEvent(new Event("change"));
+document.getElementById("result").style.display = "none";
+form.style.display = "block";
+window.scrollTo({ top:0, behavior:"smooth"});
+});
+</script>
+</body>
+</html>
